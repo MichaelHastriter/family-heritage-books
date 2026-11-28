@@ -529,7 +529,531 @@
     "message": "Listen and follow.",
     "color": "#52756b",
     "symbol": "road",
-    "status": "soon"
+    "status": "available",
+    "pages": [
+      {
+        "n": 1,
+        "title": "Cover",
+        "paragraphs": [
+          "THE VOICE THAT LEADS YOU HOME",
+          "A True Story of Family, Hope, and Purpose",
+          "The story of Floyd Baum's family, told for his grandchildren and all the generations to come."
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Dedication",
+        "paragraphs": [
+          "For the grandchildren of Floyd and Susan Baum,",
+          "And for every child who will someday call this family their own.",
+          "May you remember the people who worked, prayed, and sacrificed before you.",
+          "May you learn from their mistakes as well as their triumphs.",
+          "And whenever you wonder where life will take you, may you remember something wonderful:",
+          "Heavenly Father knows who you are.",
+          "And He knows the way home."
+        ]
+      },
+      {
+        "n": 3,
+        "title": "A Boy Named Sylvester",
+        "paragraphs": [
+          "Have you ever wondered where your name came from?",
+          "Sometimes a name carries a story that began long before you were born.",
+          "Grandpa Floyd's full name is Floyd Sylvester Baum.",
+          "His father was named Carl Sylvester Baum.",
+          "And the name Sylvester appeared even further back in his family tree, in the name of an ancestor called Elsyness Sylvester Baum!",
+          "When Floyd was a boy, some children teased him by calling him Sylvester the Cat.",
+          "But his name connected him to generations of people who had lived before him.",
+          "And each of those people had something to teach him.",
+          "Our story begins across a great ocean, in the countryside of England."
+        ]
+      },
+      {
+        "n": 4,
+        "title": "The Little Girl Who Learned to Work",
+        "paragraphs": [
+          "In 1877, a little girl named Alice Maud Dunn was born in Devon, England.",
+          "She was raised by her grandparents, Samuel Dunn and Ann Hammett.",
+          "Her grandfather was a blacksmith.",
+          "His work required strong arms, patience, and long hours beside a hot fire.",
+          "Life was not easy for their family.",
+          "When Alice was only eight years old, she was sent to work in other people's homes.",
+          "She cleaned, carried things, and helped with household chores.",
+          "Eventually, she even worked in a cottage belonging to royalty!",
+          "Little Alice learned how to work at an age when most children today are still learning their multiplication tables."
+        ]
+      },
+      {
+        "n": 5,
+        "title": "The Man Who Would Cross an Ocean",
+        "paragraphs": [
+          "One day, a young deliveryman named Elias Cole arrived at a home where Alice worked.",
+          "He rode his bicycle from place to place, making deliveries.",
+          "He once asked Alice to marry him, not realizing how young she was. She was only nine years old!",
+          "Alice thought he was quite ridiculous and said no.",
+          "Elias eventually traveled to America, where he worked cleaning a railroad station.",
+          "He saved his money and became an American citizen.",
+          "Years later, when Alice was grown, Elias returned to England and asked her again.",
+          "Once again, she said no!",
+          "But when Elias returned in 1906, Alice decided for herself that she wanted to marry him.",
+          "A great adventure was about to begin."
+        ]
+      },
+      {
+        "n": 6,
+        "title": "A Little House in America",
+        "paragraphs": [
+          "Alice and Elias were married on April 15, 1906.",
+          "Soon afterward, they boarded an enormous ship called the Oceanic.",
+          "They sailed from Liverpool, England, across the Atlantic Ocean.",
+          "Imagine leaving behind everything familiar and beginning a new life thousands of miles away!",
+          "Elias had saved enough money to purchase a house in Baker, Oregon.",
+          "He paid $900 for it.",
+          "There, Alice and Elias built a home and raised their family.",
+          "Many years later, their grandson Floyd would remember that little house as his first home.",
+          "He would play beneath the apricot trees and learn many things from his grandmother there."
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Grandma Who Never Seemed to Sleep",
+        "paragraphs": [
+          "Elias died when his daughter Evelyn was only eighteen years old.",
+          "Alice never remarried.",
+          "Instead, she spent much of her remaining life living with her daughters and helping their families.",
+          "By the time Floyd knew her, she was Grandma Cole.",
+          "Floyd lived with her until he was almost nine years old. Even after that, she often came to stay with his family.",
+          "Grandma went to bed at eight o'clock in the evening and woke up at four o'clock in the morning.",
+          "If she wasn't cooking on her wood-burning stove, she was growing vegetables in her garden.",
+          "She made bread, biscuits, and delicious pies.",
+          "And whenever little Floyd was nearby, she found something for him to do!"
+        ]
+      },
+      {
+        "n": 8,
+        "title": "The Secret Mark on the Porch",
+        "paragraphs": [
+          "There was something unusual about Grandma Cole's porch.",
+          "Someone had left a little mark on one of its posts.",
+          "Travelers who rode the trains knew what that mark meant.",
+          "Here was a home where a hungry person could find something to eat.",
+          "When someone knocked, Grandma Cole invited him to sit on her porch.",
+          "She prepared pancakes, sometimes with eggs or jelly, and carried them outside.",
+          "When the traveler finished eating, he left the plate and fork behind.",
+          "Grandma washed them and went back to work.",
+          "She did not have to know someone's name to know that he was hungry."
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Don't Be a Nuisance!",
+        "paragraphs": [
+          "Grandma Cole believed that everyone should learn to work.",
+          "Even little boys!",
+          "She taught Floyd to pick apricots, carry firewood, gather vegetables, and take care of chickens.",
+          "She grew Jerusalem artichokes, which looked like sunflowers above the ground but had something delicious hidden beneath the soil.",
+          "Floyd helped knead bread and roll out pie crusts.",
+          "Of course, when the children became too noisy, Grandma sent them outside!",
+          "She wanted Floyd to learn to be useful.",
+          "And she had a special expression for what she did not want him to become:",
+          "A nuisance!",
+          "Grandma Cole lived to be almost ninety-nine years old."
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Rolling Toward Grandma",
+        "paragraphs": [
+          "Floyd loved spending time with Grandma Cole.",
+          "Sometimes he even shared her bed.",
+          "But Grandma Cole was a little rounder than Floyd, and the mattress sank beneath her.",
+          "Whenever Floyd fell asleep, he rolled downhill toward Grandma!",
+          "He discovered that if he hung his arm over the edge of the bed, he could stay on his own side.",
+          "But as soon as he fell asleep and his arm relaxed...",
+          "Down he went again!",
+          "Many years later, when someone asked Floyd which grandparent had influenced him the most, he thought of Grandma Cole.",
+          "She had taught him so many things.",
+          "And given him so many reasons to smile."
+        ]
+      },
+      {
+        "n": 11,
+        "title": "The Grandma Who Took Charge",
+        "paragraphs": [
+          "On the other side of Floyd's family was another remarkable grandmother.",
+          "Her name was Augusta Clotilda Hiatt Baum.",
+          "She was born in Parker, Idaho, in 1895.",
+          "As a girl, Augusta worked in sugar beet fields.",
+          "As a teenager, she drove a wagon pulled by horses to collect supplies.",
+          "She grew into a woman who knew how to get things done.",
+          "When Grandma Augusta gave directions, everyone usually listened.",
+          "And sometimes, if little Floyd thought he might be in trouble, he found a good place to hide!",
+          "But behind Grandma's commanding voice was a heart devoted to her family and to Jesus Christ."
+        ]
+      },
+      {
+        "n": 12,
+        "title": "A Lifetime of Serving",
+        "paragraphs": [
+          "In those days, there were not always doctors or hospitals nearby.",
+          "When someone needed help, Augusta was often there.",
+          "She cared for family members, friends, and neighbors.",
+          "Later, some of her happiest years were spent helping mothers and newborn babies at St. Joseph Hospital in La Grande, Oregon.",
+          "She loved music and served as a teacher, choir director, and Primary president.",
+          "She also made beautiful quilts, pillows, and little footstools for her family.",
+          "Her hands were rarely still.",
+          "There was always something to make.",
+          "Something to teach.",
+          "Or someone who needed her."
+        ]
+      },
+      {
+        "n": 13,
+        "title": "The Best Hamburgers in Town",
+        "paragraphs": [
+          "Grandma Augusta's husband was Carl Edgar Baum.",
+          "He was born in Illinois in 1890.",
+          "Grandpa Carl was a quiet, gentle man who worked hard to provide for his eight children.",
+          "He worked in a grocery store, on a farm, and eventually as a cook.",
+          "His family experienced sadness, too.",
+          "Two of his sons died much too young.",
+          "Through difficult times, Grandpa Carl continued working to care for his family.",
+          "Many years after he died, a man discovered that Floyd was his grandson.",
+          "The man immediately remembered something wonderful about Grandpa Carl.",
+          "His hamburgers!",
+          "Apparently, they were among the very best in town."
+        ]
+      },
+      {
+        "n": 14,
+        "title": "Mother's Little Helper",
+        "paragraphs": [
+          "Floyd's mother was Evelyn May Cole Baum.",
+          "She was born in Baker, Oregon, on May 10.",
+          "Floyd had an older brother, Wayne Orlin, and an older sister, Norma Jeanne.",
+          "Of the three children, little Floyd especially loved following Mother everywhere.",
+          "His brother joked that Floyd was tied to Mother's apron strings.",
+          "When Evelyn used her sewing machine, Floyd helped push its foot pedal.",
+          "When she cooked, he poured in ingredients and stirred them.",
+          "When she washed clothes, he helped with the laundry.",
+          "There were probably faster ways for Mother to finish her work.",
+          "But she let Floyd help anyway.",
+          "And that made him feel important."
+        ]
+      },
+      {
+        "n": 15,
+        "title": "The Poem on the Table",
+        "paragraphs": [
+          "Evelyn had grown up attending the Episcopal Church.",
+          "Later, two missionaries taught Evelyn and her husband about the restored gospel of Jesus Christ.",
+          "Evelyn believed in Jesus, but she wondered whether Joseph Smith truly was a prophet.",
+          "The missionaries encouraged her to pray.",
+          "So she did.",
+          "The following morning, Evelyn discovered a poem about Joseph Smith on her dining room table.",
+          "The handwriting was her own, although she could not remember writing it.",
+          "This experience became a treasured part of her testimony.",
+          "She hoped that someday her little boy would serve a mission and discover his own testimony, too."
+        ]
+      },
+      {
+        "n": 16,
+        "title": "This Is My Boy, Floyd",
+        "paragraphs": [
+          "Floyd's father was Carl Sylvester Baum.",
+          "He was born in Nampa, Idaho, in 1916.",
+          "Father worked at a lumber mill, where enormous kilns dried freshly cut wood.",
+          "Sometimes he needed to visit the mill at night.",
+          "Whenever he asked Floyd if he wanted to come along, Floyd was delighted!",
+          "Father let him help with little jobs and introduced him to the people who worked there.",
+          "\"This is my boy, Floyd.\"",
+          "Floyd never forgot how those words made him feel.",
+          "His father was proud of him.",
+          "And being together was one of the best parts of Father's work."
+        ]
+      },
+      {
+        "n": 17,
+        "title": "The Patience of Job",
+        "paragraphs": [
+          "Mother often said that Father had the patience of Job.",
+          "Little Floyd did not know much about Job from the Bible, but he knew his father was patient!",
+          "When Floyd made mistakes, Father corrected him calmly.",
+          "Father kept the records for their little church congregation of about twenty-five people.",
+          "He volunteered to visit families who lived far away. Sometimes he and Floyd traveled thirty-five miles, only to find nobody home.",
+          "Did Father give up? No! They went back another day.",
+          "In July 1951, Floyd's family traveled to the Manti Temple in Utah, where they were sealed together as a family.",
+          "Floyd was about seven years old.",
+          "He could not yet imagine how much the temple would mean to him someday."
+        ]
+      },
+      {
+        "n": 18,
+        "title": "The Lion in the Apricot Tree",
+        "paragraphs": [
+          "Floyd was not always a perfectly behaved little boy.",
+          "One day, he and his friends were pretending to be lions and tigers.",
+          "Floyd climbed an apricot tree and decided to leap out like a mighty lion.",
+          "But something unexpected happened.",
+          "A branch caught the seat of his pants!",
+          "Instead of landing like a lion, Floyd dangled helplessly from the tree.",
+          "Then his friend pushed him loose.",
+          "Down Floyd went, landing headfirst!",
+          "His frightened friends called for help, and Mother came running.",
+          "Fortunately, Floyd recovered.",
+          "Many years later, he still laughed when he told the story.",
+          "Perhaps being a lion was not such a good idea after all!"
+        ]
+      },
+      {
+        "n": 19,
+        "title": "The Golden Stairs",
+        "paragraphs": [
+          "One of Grandma Augusta's favorite memories came from when Floyd was only four or five years old.",
+          "Grandma was sweeping her floors, getting ready for visitors.",
+          "Little Floyd followed her around.",
+          "Then he said something that surprised her.",
+          "\"Grandma, you and I are going to climb the golden stairs together when Jesus comes.\"",
+          "Grandma never forgot those words.",
+          "Whenever Floyd grew older and came to visit, she reminded him of what he had said.",
+          "She remembered it even after Floyd became a grown man and married Susan.",
+          "A little boy had given his grandmother a beautiful picture of being together with Jesus someday."
+        ]
+      },
+      {
+        "n": 20,
+        "title": "The Car With Nobody Inside",
+        "paragraphs": [
+          "When Floyd was fourteen years old, Grandpa Carl Edgar Baum died.",
+          "Floyd traveled by bus to Oregon to attend his funeral.",
+          "As the family drove toward the cemetery, Floyd noticed something alarming.",
+          "A parked car was rolling down a hill.",
+          "And nobody was driving it!",
+          "Floyd hurried to help stop the runaway car.",
+          "Then he returned to the funeral procession.",
+          "His family hardly noticed that he had been gone!",
+          "Floyd had always been interested in how things worked.",
+          "And as he grew older, that interest would lead him on some remarkable adventures.",
+          "Not all of them would end quite so well."
+        ]
+      },
+      {
+        "n": 21,
+        "title": "Trumpets and Troubles",
+        "paragraphs": [
+          "As a teenager, Floyd discovered that he loved music.",
+          "He played the trumpet in his school band.",
+          "And the pep band.",
+          "And the dance band.",
+          "And the jazz band!",
+          "If there was a band that needed a trumpet, Floyd seemed to be in it.",
+          "But Floyd also became a rather adventurous teenager.",
+          "Sometimes he made choices that he would later regret.",
+          "His mother still hoped that he would serve a mission.",
+          "But Floyd had other interests.",
+          "He was fascinated by engines, tools, and anything with wheels.",
+          "And soon, cars became one of the most important things in his life."
+        ]
+      },
+      {
+        "n": 22,
+        "title": "The Little Chevrolet",
+        "paragraphs": [
+          "When Floyd's older brother Wayne left to serve a mission, he entrusted Floyd with his 1956 Chevrolet convertible.",
+          "There was just one problem.",
+          "Almost everything was broken!",
+          "The engine smoked.",
+          "The transmission made terrible noises.",
+          "The tires were worn out.",
+          "A car dealership offered Floyd only $150 for it.",
+          "So Floyd went to work.",
+          "He repaired the engine, rebuilt the transmission, and fixed the other damaged parts.",
+          "By the time he took the car to Brigham Young University in 1962, another dealership offered him $2,000!",
+          "Floyd was proud of what he had accomplished.",
+          "He had learned that patience and hard work could transform something that seemed nearly worthless."
+        ]
+      },
+      {
+        "n": 23,
+        "title": "Broken Dreams",
+        "paragraphs": [
+          "Unfortunately, Floyd's beautiful Chevrolet did not stay beautiful for long.",
+          "One day, another car collided with his at an intersection.",
+          "Floyd's Chevrolet was badly damaged.",
+          "But Floyd was fortunate to escape without serious injuries.",
+          "He hurried to see whether the people in the other car were all right.",
+          "Later, at the hospital, Floyd cried.",
+          "He had spent so much time working on that car.",
+          "And now it was ruined.",
+          "But Floyd did not stop building cars.",
+          "He built another.",
+          "And another.",
+          "Until he built a little sports car with a fiberglass body.",
+          "He called it Wildfire. And it would change the direction of his entire life."
+        ]
+      },
+      {
+        "n": 24,
+        "title": "The Day Everything Changed",
+        "paragraphs": [
+          "In May 1965, around Mother's Day and Evelyn's birthday, Floyd made a choice he would never forget.",
+          "Instead of spending time with his mother, he went racing in Wildfire.",
+          "Suddenly, he lost control.",
+          "The car raced across rough ground toward a hillside.",
+          "Floyd could have been terribly injured.",
+          "Somehow, he regained control.",
+          "Then Floyd heard something that he would remember for the rest of his life.",
+          "A voice seemed to warn him that there was more to life than what he was doing.",
+          "Floyd realized that he needed to change.",
+          "And this time, he was ready to listen."
+        ]
+      },
+      {
+        "n": 25,
+        "title": "A Different Road",
+        "paragraphs": [
+          "Floyd drove Wildfire home and into his garage.",
+          "He removed its engine and transmission.",
+          "He pushed the car outside.",
+          "He would never drive it again.",
+          "Then Floyd contacted his branch president.",
+          "Did he still want Floyd to serve a mission?",
+          "Floyd was twenty-one years old.",
+          "For years, his mother had dreamed of this moment.",
+          "But now Floyd was making that decision for himself.",
+          "He left home to serve as a missionary for The Church of Jesus Christ of Latter-day Saints in Central America.",
+          "He thought he was going to teach other people.",
+          "He had no idea how much he was about to learn."
+        ]
+      },
+      {
+        "n": 26,
+        "title": "A Voice in Costa Rica",
+        "paragraphs": [
+          "One morning in Costa Rica, Floyd was walking with his missionary companion.",
+          "As they walked, Floyd had an unexpected spiritual experience.",
+          "He felt a question come into his mind.",
+          "If someone in his family died, would he want to return home?",
+          "Floyd wondered where the question had come from.",
+          "The following morning, at nearly the same place, another question came.",
+          "What if it was his mother?",
+          "Floyd loved his mother very much.",
+          "He decided to write a letter home, telling his parents what wonderful parents they had been.",
+          "He wanted them to know how grateful he was."
+        ]
+      },
+      {
+        "n": 27,
+        "title": "A Mother's Dream",
+        "paragraphs": [
+          "In February 1966, Floyd's mission president and his wife came to visit him.",
+          "They brought sad news.",
+          "Floyd's mother had died.",
+          "But Floyd had already felt that she would not be there when he returned home.",
+          "He was grateful that he had written to her before she died.",
+          "Years earlier, his family had been sealed in the temple. The promise of being together again offered hope.",
+          "Mother had wanted him to serve a mission for so many years.",
+          "And now, although he missed her terribly, Floyd continued serving.",
+          "Through his experiences, Floyd began to understand something he had not fully understood before.",
+          "He was not forgotten.",
+          "Heavenly Father knew him.",
+          "Jesus Christ knew him.",
+          "And he did not have to face his sorrow alone."
+        ]
+      },
+      {
+        "n": 28,
+        "title": "The Mother Who Was Still Near",
+        "paragraphs": [
+          "Floyd experienced many remarkable things during his mission.",
+          "He learned to listen more carefully to spiritual promptings.",
+          "He learned to trust Heavenly Father.",
+          "He even felt that someday he would marry a woman with Jewish heritage.",
+          "Floyd obtained two books to learn Hebrew, wondering whether he might need to travel all the way to Jerusalem to find her!",
+          "As the end of his mission approached, he wished that he could tell his mother everything he had experienced.",
+          "Then he felt a beautiful reassurance.",
+          "\"I've been with you all the way.\"",
+          "Floyd treasured that experience.",
+          "He believed that the love which connected him to his mother had not ended when she died."
+        ]
+      },
+      {
+        "n": 29,
+        "title": "The Girl He Didn't Have to Find in Jerusalem",
+        "paragraphs": [
+          "On November 16, 1967, Floyd met a young woman named Susan Gertrude Barnson.",
+          "He did not have to travel to Jerusalem after all!",
+          "He met her at Brigham Young University.",
+          "Susan loved books, learning, and the gospel of Jesus Christ.",
+          "And her mother's family came from a Jewish heritage in Germany.",
+          "Floyd came to believe that their meeting was a miracle, one that had begun with the spiritual promptings of their mothers.",
+          "He fell in love with Susan.",
+          "When she wanted to study in Austria, he encouraged her to go.",
+          "And when she returned, he was waiting at the airport with twelve long-stemmed red roses.",
+          "On one of the stems was a very special surprise.",
+          "An engagement ring!"
+        ]
+      },
+      {
+        "n": 30,
+        "title": "Two Stories Become One",
+        "paragraphs": [
+          "In June 1968, Floyd and Susan were married in the Oakland California Temple.",
+          "Their two family stories had become one.",
+          "The boy who loved anything with wheels was now learning to fly! In 1970, Floyd was training to become a pilot in the United States Air Force.",
+          "Together, Floyd and Susan raised a family. They made music together, too!",
+          "Floyd served as a bishop and searched for the names and stories of his ancestors.",
+          "Together, he and Susan served in temples, helping families across generations.",
+          "Susan helped Floyd deepen his love for Jesus Christ.",
+          "And Floyd never stopped appreciating the woman he had come to love.",
+          "Their children grew up, and their family grew and grew.",
+          "Until their family story reached you."
+        ]
+      },
+      {
+        "n": 31,
+        "title": "Save Your Fork",
+        "paragraphs": [
+          "Grandpa Floyd loved telling a story about a man whose grandmother made wonderful pies.",
+          "Whenever dinner was finished, she would tell everyone:",
+          "\"Save your fork.\"",
+          "That meant dessert was coming!",
+          "Many years later, when the man died, people noticed a fork in his shirt pocket.",
+          "Why?",
+          "Because he believed the best was still to come.",
+          "Grandpa Floyd loved that message.",
+          "He believed that death was not the end of our family story.",
+          "He believed that someday he would see his mother and grandparents again.",
+          "Floyd even joked that when Jesus came again, perhaps Grandma Augusta could come down those golden stairs to meet him!",
+          "There was still so much to look forward to."
+        ]
+      },
+      {
+        "n": 32,
+        "title": "And Now, Dear Child…",
+        "paragraphs": [
+          "And now, dear child, it is your turn.",
+          "You may love building things like Grandpa Floyd.",
+          "You may love music like Grandma Augusta.",
+          "You may enjoy growing things like Grandma Cole.",
+          "You may discover talents that no one in your family has ever had before.",
+          "You will make mistakes.",
+          "You may sometimes wonder which direction to go.",
+          "When Grandpa Floyd was asked what he wanted the generations to come to remember, he spoke about the temple and the guidance of the Spirit.",
+          "He remembered singing a hymn about Joseph Smith in the temple and feeling the same assurance his mother had felt years before.",
+          "From his childhood visit to the Manti Temple to his years serving with Grandma Susan, Floyd had learned to trust Jesus Christ.",
+          "So remember:",
+          "Heavenly Father knows who you are.",
+          "Speak to Him.",
+          "Listen for His guidance.",
+          "And when you discover the right direction, have the courage to follow it.",
+          "You are never too young to begin.",
+          "And you are never too far away to find your way home.",
+          "The End."
+        ]
+      }
+    ],
+    "preview": true
   },
   {
     "id": "pauline",
