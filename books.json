@@ -1063,8 +1063,400 @@
     "message": "Dream big and make memories.",
     "color": "#94759e",
     "symbol": "lake",
-    "status": "soon",
-    "provisional": true
+    "status": "available",
+    "preview": true,
+    "pages": [
+      {
+        "n": 1,
+        "title": "Cover",
+        "paragraphs": [
+          "THE MEMORIES WE MAKE TOGETHER",
+          "A True Story of Dreams, Adventure, and Family",
+          "The story of Pauline Hastriter and her ancestors, told for her grandchildren and the generations still to come."
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Dedication",
+        "paragraphs": [
+          "For the grandchildren of Pauline and Mike Hastriter,",
+          "And for every child who will someday call this family their own.",
+          "May you discover the wonderful things you can do.",
+          "May you find joy in the people you love.",
+          "And may you always remember that some of life's greatest treasures are not things we buy.",
+          "They are the memories we make together."
+        ]
+      },
+      {
+        "n": 3,
+        "title": "A Dream on the Shore",
+        "paragraphs": [
+          "Imagine a beautiful lake surrounded by mountains and tall pine trees.",
+          "Imagine a little cabin filled with cousins, laughter, and the delicious smell of pancakes.",
+          "For a little girl named Pauline, this was the place she could hardly wait to visit each summer.",
+          "But the story of that little cabin began long before Pauline was born.",
+          "It began with a grandmother who had a big dream."
+        ]
+      },
+      {
+        "n": 4,
+        "title": "A Doctor with a Dream",
+        "paragraphs": [
+          "One of Pauline's grandfathers was Dr. Rollo Onley Payne.",
+          "He was born in Iowa in 1877. He finished school at sixteen and completed his medical training while still a young man.",
+          "In 1900, he moved to Ontario, Oregon, where he became a pioneer doctor.",
+          "Becoming a doctor in those days was a remarkable achievement.",
+          "He also had a wonderful sense of humor!",
+          "Pauline never had the chance to meet him, but the stories of his life taught her to pursue an education, follow her dreams, and remember to laugh."
+        ]
+      },
+      {
+        "n": 5,
+        "title": "A Grandmother Full of Talents",
+        "paragraphs": [
+          "Dr. Payne married Margaret Mae Maule, who became Pauline's Grandma Payne.",
+          "They had four children. Their oldest daughter, Helen, would someday become Pauline's mother.",
+          "Grandma Payne had many talents.",
+          "She learned to make beautiful hats. She could play the piano, too.",
+          "In the days when movies had no recorded voices, she played music to accompany the pictures on the screen.",
+          "But one of her greatest talents was bringing people together."
+        ]
+      },
+      {
+        "n": 6,
+        "title": "A Five-Hundred-Dollar Dream",
+        "paragraphs": [
+          "Around 1932, Grandma Payne decided to build a cabin beside Payette Lake in McCall, Idaho.",
+          "She and her brother leased neighboring pieces of land beside the lake for just ten dollars a year each, as Pauline remembered it.",
+          "Grandma Payne's little cabin cost only five hundred dollars to build.",
+          "She called it Bar Nothing.",
+          "To her, that meant everyone was welcome.",
+          "She had made a place where her family could come together for years and years."
+        ]
+      },
+      {
+        "n": 7,
+        "title": "The Other Side of the Family",
+        "paragraphs": [
+          "Pauline's father came from the Butler family.",
+          "His father, Elbert Byron Butler Jr., was a farmer and stockman who worked on a small ranch between Nyssa and Ontario, Oregon.",
+          "He died before Pauline was born, so she never got to hear his stories in person.",
+          "But the land where he had worked became part of her family's history.",
+          "And his son Vernon would pass on a love of farming, animals, and the outdoors to a little girl of his own."
+        ]
+      },
+      {
+        "n": 8,
+        "title": "The Grandmother Who Walked Everywhere",
+        "paragraphs": [
+          "Pauline's Grandma Butler, Ada Ellen Glenn Butler, was a quiet, religious woman.",
+          "She went to the Christian church every Sunday and read her Bible and newspaper.",
+          "She never drove a car. Instead, she walked wherever she needed to go.",
+          "She nearly always wore a dress. Pauline remembered one exception: when Grandma was getting ready to pick huckleberries, she put on pants!",
+          "Grandma Butler lived simply and showed her love in quiet ways.",
+          "Her example taught Pauline that a peaceful life could be a beautiful life."
+        ]
+      },
+      {
+        "n": 9,
+        "title": "The Farmer and the Teacher",
+        "paragraphs": [
+          "Pauline's father was Vernon Melvin Butler. Her mother was Helen Wilhelmina Payne, the oldest of Grandma Payne's children.",
+          "Both of them had gone to college.",
+          "Vernon became a farmer. Helen became a teacher who taught difficult subjects like chemistry and trigonometry.",
+          "They lived on an eighty-acre farm near Adrian, Oregon.",
+          "There were cows, chickens, dogs, cats, and even a few sheep.",
+          "In 1946, little Pauline Lorraine Butler was born into this family. Her older sister was named Margaret Ada. Pauline remembered being the youngest of three children.",
+          "What a wonderful place for a child who loved animals and adventure!"
+        ]
+      },
+      {
+        "n": 10,
+        "title": "A Little Girl Who Could Read",
+        "paragraphs": [
+          "Before Pauline even started school, her father cooked breakfast and read to her.",
+          "He happened to read the very same book her first-grade teacher would use to teach the children how to read.",
+          "So when Pauline arrived at school, she already knew how!",
+          "Her teacher gave her a little group of children to help.",
+          "Imagine being a first grader and getting to be a teacher, too!",
+          "Her father's time with her had given her a wonderful start."
+        ]
+      },
+      {
+        "n": 11,
+        "title": "The Little Farmer",
+        "paragraphs": [
+          "Pauline had plenty of chores on the farm.",
+          "She helped take care of the animals before and after school. She learned to milk cows, drive a tractor, and help gather hay.",
+          "Her father gave her opportunities to raise registered Polled Hereford cattle.",
+          "She learned to care for them and take responsibility for them.",
+          "Her father loved fishing, and Pauline loved spending time outdoors, too.",
+          "She was learning that hard work could open the door to wonderful adventures."
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Rosie and Her Twins",
+        "paragraphs": [
+          "One of Pauline's cows was named Rosie.",
+          "And one day Rosie had a surprise: twin calves!",
+          "Pauline took Rosie to the fair, where she won a grand championship.",
+          "One of Rosie's calves earned a blue ribbon, too. Pauline remembered calling one of the calves Big Mike.",
+          "She even won another calf at the fair!",
+          "By the time she finished high school, Pauline remembered having about nine cattle. The money from them helped her go to college.",
+          "Her hard work on the farm was helping her reach her own big dream."
+        ]
+      },
+      {
+        "n": 13,
+        "title": "The Teacher Who Could Do Almost Anything",
+        "paragraphs": [
+          "Pauline's mother, Helen, was good at so many things.",
+          "She could swim, skate, write poetry, sew, and make delicious pies.",
+          "When Pauline was little, her mother even made an enormous goose with wings that moved up and down. Pauline got to ride it across the school stage in a costume her mother had made!",
+          "Helen encouraged Pauline to study hard and earn good grades.",
+          "She also taught her how to make pie dough and how to take out crooked sewing stitches and try again.",
+          "Pauline learned that learning could be useful, creative, and fun."
+        ]
+      },
+      {
+        "n": 14,
+        "title": "The Spookiest Halloween",
+        "paragraphs": [
+          "Pauline's mother loved holidays and had a mischievous sense of humor.",
+          "One Halloween, she borrowed a skeleton from her brother, Dr. Bob Payne.",
+          "She hung it in a dark downstairs bathroom and put a light inside its skull.",
+          "When trick-or-treaters arrived, she led them down the stairs and turned on the light.",
+          "What a surprise they got!",
+          "Pauline remembered her mother's creativity and laughter long after that Halloween was over."
+        ]
+      },
+      {
+        "n": 15,
+        "title": "We're Going to the Lake!",
+        "paragraphs": [
+          "Every summer, Pauline could hardly wait to go to McCall.",
+          "First, she went to Ontario to meet Grandma Payne.",
+          "Then it was time to squeeze into the car with the other children. Pauline remembered sitting between two dogs, Corby and Mitch.",
+          "The car was crowded, but that did not matter.",
+          "They were going to the lake!",
+          "Grandma's little cabin was waiting, and so were all those wonderful days with her cousins."
+        ]
+      },
+      {
+        "n": 16,
+        "title": "Grandma's Cabin Rules",
+        "paragraphs": [
+          "Grandma Payne wanted everyone to have fun, but she had a few rules.",
+          "Everyone had a job. The children signed up for kitchen patrol to help with meals and dishes.",
+          "Breakfast might include sourdough pancakes and fish caught in the lake.",
+          "Every huckleberry on the plate had to be eaten!",
+          "They waited an hour after breakfast before swimming, and everyone in a boat had to wear a life jacket.",
+          "Grandma watched the children from her swing.",
+          "She had created a place where everyone could belong and everyone could help."
+        ]
+      },
+      {
+        "n": 17,
+        "title": "Adventures on Payette Lake",
+        "paragraphs": [
+          "At the lake, there was always something to do.",
+          "Pauline and her cousins learned to drive a boat and pull water-skiers. They went fishing and hiking to mountain lakes.",
+          "When the huckleberries were ripe, everyone took a bucket and went picking. They even sold some berries to local stores.",
+          "Pauline's mother loved those adventures, too. She was still water-skiing in her clothes and hat at seventy-six years old!",
+          "Grandma Payne's five-hundred-dollar dream had become something money could never measure."
+        ]
+      },
+      {
+        "n": 18,
+        "title": "A Little Girl with a Big Paddle",
+        "paragraphs": [
+          "There was a ping-pong table in the basement of Pauline's farmhouse.",
+          "When she was small, she could hardly see over the top of it. Her older brother and sister played with their friends, and Pauline wanted to play, too.",
+          "So she practiced.",
+          "She grew up to be a very good ping-pong player. She also enjoyed softball, basketball, baseball, and soccer.",
+          "She loved being active and discovering what she could do.",
+          "You don't have to be big to start learning something wonderful!"
+        ]
+      },
+      {
+        "n": 19,
+        "title": "The Boy with the Football",
+        "paragraphs": [
+          "One morning before school in Adrian, Pauline and her friends sat on the grass watching the boys play football.",
+          "A new boy caught her attention. He could throw a football so well that Pauline decided she wanted to meet him.",
+          "His name was Mike Hastriter. Pauline was in seventh grade, and Mike was in eighth.",
+          "She tried to be where he was and remembered taking a choir class with him. She counted the times he winked at her from across the room.",
+          "Little did she know how much of her story would someday include that boy."
+        ]
+      },
+      {
+        "n": 20,
+        "title": "A Dance and a Dream",
+        "paragraphs": [
+          "As the years passed, Mike played football, basketball, baseball, and ran track.",
+          "Pauline was a cheerleader, so she had plenty of opportunities to see him.",
+          "When a Sadie Hawkins dance was coming, she asked Mike to go with her.",
+          "But he already had a date!",
+          "So Pauline went with another boy, even though she wished she could dance with Mike.",
+          "Eventually Mike began spending more time with her, and they dated during high school.",
+          "Sometimes the best things in life take a little patience."
+        ]
+      },
+      {
+        "n": 21,
+        "title": "The Day Pauline Lost Her Father",
+        "paragraphs": [
+          "On February 24, 1962, Pauline's father died suddenly of a heart attack.",
+          "Pauline was sixteen years old.",
+          "She missed the father who had read to her, taught her about animals, and cheered for her at her games.",
+          "She began wondering whether there was more to life than the years we spend here on earth.",
+          "She wanted to know if families could be together again someday.",
+          "Her father's death was a very sad part of her story, but it also began a search that would change her life."
+        ]
+      },
+      {
+        "n": 22,
+        "title": "The Birthday Parties She Wasn't Invited To",
+        "paragraphs": [
+          "On Wednesdays, some of Pauline's school friends would get off the bus at the Peterson home.",
+          "Pauline thought they were going to birthday parties without her!",
+          "But they were really going to Primary, a church meeting for children.",
+          "Later, while riding a bus home from a school sporting event, a friend invited Pauline to church.",
+          "Her friends talked with her about their beliefs at school and on the bus.",
+          "Their invitations helped her begin learning about the gospel of Jesus Christ."
+        ]
+      },
+      {
+        "n": 23,
+        "title": "The Morning She Prayed",
+        "paragraphs": [
+          "Missionaries taught Pauline about prayer and gave her scriptures to read, including the Book of Mormon.",
+          "One morning, while her mother was in another bedroom, Pauline prayed and asked God if the Book of Mormon was true.",
+          "She remembered feeling an answer deep inside her.",
+          "When she opened her eyes, she noticed sunlight streaming into her room in a way she had never seen before.",
+          "Pauline believed that Heavenly Father had answered her prayer.",
+          "Her new faith became one of the most important parts of her life."
+        ]
+      },
+      {
+        "n": 24,
+        "title": "Grandma's Little Apartment",
+        "paragraphs": [
+          "After high school, Pauline attended Treasure Valley Community College in Ontario, Oregon.",
+          "Grandma Butler welcomed her into her little apartment and cooked meals for her.",
+          "Pauline had grown up on a farm, and a large university seemed a little intimidating.",
+          "But her parents had both gone to college, and she wanted to earn a degree, too.",
+          "Grandma Butler's help gave Pauline a place to begin.",
+          "Sometimes a big dream begins in a very small room."
+        ]
+      },
+      {
+        "n": 25,
+        "title": "A Choice of Her Own",
+        "paragraphs": [
+          "Pauline's mother did not want her to join The Church of Jesus Christ of Latter-day Saints.",
+          "Pauline continued learning and attending church while she was away at college.",
+          "She was eventually baptized in Corvallis, Oregon.",
+          "When her mother learned what had happened, she was upset and needed time to understand.",
+          "But over the years, Helen saw the good that Pauline's faith brought into her life. She even helped Pauline get to Brigham Young University.",
+          "Their love for each other continued as they learned to live with their differences."
+        ]
+      },
+      {
+        "n": 26,
+        "title": "A Box of Books",
+        "paragraphs": [
+          "Mike had gone away to college, joined the Navy, and eventually served as a medical corpsman with Marines in Vietnam.",
+          "Before leaving, he had surprised Pauline at the ranch with a ring. Pauline remembered that it was not a formal engagement.",
+          "As Pauline learned more about the gospel, she wanted to share it with Mike.",
+          "She arranged for missionaries to visit him in California and sent him a big box of books about the Church.",
+          "Mike later joined the Church, too.",
+          "Pauline liked to think of this as a ripple effect: one choice can touch many lives."
+        ]
+      },
+      {
+        "n": 27,
+        "title": "The Boy Who Came Back",
+        "paragraphs": [
+          "One summer, while Pauline was at Brigham Young University, her mother called her with a surprise.",
+          "Mike was at the ranch!",
+          "Pauline had not seen him for a long time. Her brother picked her up at the Boise airport and brought her home.",
+          "When she saw Mike again, those old feelings were still there.",
+          "Eventually, Pauline and Mike married and were sealed in the Salt Lake Temple.",
+          "The farm girl and the boy with the football had a new adventure ahead of them."
+        ]
+      },
+      {
+        "n": 28,
+        "title": "Two Diplomas and Two Little Boys",
+        "paragraphs": [
+          "When Pauline and Mike arrived at Brigham Young University, the buildings looked enormous.",
+          "They had grown up in a little town, and being surrounded by so many people felt overwhelming at first.",
+          "But they learned their way around and worked hard. Pauline encouraged Mike to keep pursuing his education.",
+          "By the time they graduated together, they had two little boys!",
+          "While Mike continued his education, another child was born.",
+          "Pauline remembered how challenging those years were, and what they taught her: it is possible to do hard things."
+        ]
+      },
+      {
+        "n": 29,
+        "title": "Building a Life Together",
+        "paragraphs": [
+          "Pauline and Mike raised six children.",
+          "They worked hard, learned to compromise, and supported each other through the joys and difficulties of family life.",
+          "Mike became a scientist who studied fleas and wrote many scientific publications. Pauline loved his humor, his willingness to help others, and the way he cared for their family.",
+          "He said that although Pauline called him her rock, she was his rock, too.",
+          "They loved serving, traveling, and going to the temple together.",
+          "Their greatest adventures were the ones they shared."
+        ]
+      },
+      {
+        "n": 30,
+        "title": "Making Time for Memories",
+        "paragraphs": [
+          "Pauline never forgot what Grandma Payne had given her.",
+          "She and Mike loved visiting their family, traveling to national parks, and exploring the mountains and lakes of the West.",
+          "Even in their older years, they returned to McCall and hiked to mountain lakes.",
+          "Pauline, whom her grandchildren called Mazzie, loved seeing her children, grandchildren, and great-grandchildren gather together.",
+          "As she wrote beside a family photograph in 2009, “We sure love our family and all the memories!”",
+          "She encouraged her family to make time for reunions and adventures whenever they could.",
+          "Grandma Payne's dream was still making ripples, long after the first summer at Bar Nothing."
+        ]
+      },
+      {
+        "n": 31,
+        "title": "A Dream That Keeps Growing",
+        "paragraphs": [
+          "Think of all the things that helped Pauline become who she is.",
+          "A doctor who followed his dream and remembered to laugh.",
+          "A grandmother who built a little cabin so everyone could be together.",
+          "A quiet grandmother who opened her home to a college student.",
+          "A father who taught his daughter to read and care for animals.",
+          "A mother who taught her to learn, create, and have fun.",
+          "And a girl who grew up to make her own choices, follow Jesus Christ, and share a lifetime of adventures with her family.",
+          "All those stories have traveled through the generations to reach you."
+        ]
+      },
+      {
+        "n": 32,
+        "title": "And Now, Dear Child…",
+        "paragraphs": [
+          "And now, dear child, it is your turn.",
+          "What do you dream of doing?",
+          "Maybe you love animals, sports, books, music, or exploring the outdoors.",
+          "Maybe you will discover something that no one in your family has ever tried before.",
+          "When Grandma Pauline was asked what she wanted her great-grandchildren to remember, she spoke first about following Jesus Christ.",
+          "She encouraged them to love their neighbors, discover their talents, care for their bodies, serve others, pray, and be grateful.",
+          "And she shared the lesson she had learned from Grandma Payne:",
+          "“Start young, make memories with your families, think big, have fun.”",
+          "So dream big. Make time for the people you love. And remember to have fun along the way.",
+          "Dream big. Make memories.",
+          "Your family's next wonderful memory might begin with you.",
+          "The End."
+        ]
+      }
+    ]
   },
   {
     "id": "mike",
